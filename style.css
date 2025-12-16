@@ -20,11 +20,8 @@ body {
 
 .grid-item {
     /* Flex-basis or width/height approach */
-    /* 16x16 grid means each item is 1/16th of the width */
-    width: calc(100% / 16);
-    height: calc(100% / 16);
     box-sizing: border-box;
     /* Includes padding and border in the element's total width and height */
-    border: 1px solid black;
+    border: 1px solid red;
     /* Light border to see the grid squares */
 }
